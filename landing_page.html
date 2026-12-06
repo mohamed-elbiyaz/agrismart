@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgriSmart | الأرض كتعطي، والسيستيم كيحمي</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <style>
+        body { font-family: 'Cairo', sans-serif; background-color: #ffffff; color: #333; }
+        
+        /* Hero Section Styling */
+        .hero-section {
+            background: linear-gradient(rgba(0, 43, 20, 0.7), rgba(0, 43, 20, 0.7)), 
+                        url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 90vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            position: relative;
+        }
+
+        .slogan-box {
+            border-right: 5px solid #27ae60;
+            padding-right: 20px;
+            margin-bottom: 2rem;
+        }
+
+        .main-slogan {
+            font-weight: 800;
+            font-size: 3.5rem;
+            line-height: 1.2;
+        }
+
+        .accent-color { color: #27ae60; }
+
+        /* Feature Cards */
+        .feature-card {
+            border: none;
+            padding: 30px;
+            border-radius: 20px;
+            background: #f9fbf9;
+            transition: 0.3s;
+        }
+        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.05); }
+        .icon-box {
+            width: 60px;
+            height: 60px;
+            background: #e8f5e9;
+            color: #27ae60;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        /* Pricing Badge */
+        .price-tag { font-size: 2.5rem; font-weight: 800; color: #2c3e50; }
+        .trial-badge {
+            background: #fff3cd;
+            color: #856404;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white  shadow-sm sticky-top">
+        <div class="container">
+            <img style="width: 80px;" src="logo.png" alt="">
+            <a class="navbar-brand fw-bold fs-3 text-success" href="#">AGRI<span class="text-dark">SMART</span></a>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link px-3" href="#features">الخدمات</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="#pricing">الاشتراك</a></li>
+                    <li class="nav-item ms-lg-4">
+                        <a class="btn btn-success rounded-pill px-4" href="http://127.0.0.1:8000/register">ابدأ التجربة المجانية</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section">
+        <div class="container text-end">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="slogan-box">
+                        <h1 class="main-slogan">الأرض كتعطي، <br> <span class="accent-color">والسيستيم كيحمي.</span></h1>
+                    </div>
+                    <p class="lead mb-5 fs-4">استخدم قوة الذكاء الاصطناعي وصور الأقمار الصناعية لتسيير ضيعتك باحترافية وتجنب الخسائر المفاجئة.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#pricing" class="btn btn-success btn-lg rounded-pill px-5">انضم إلينا</a>
+                        <a href="#features" class="btn btn-outline-light btn-lg rounded-pill px-5">اكتشف المزيد</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="features" class="py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="icon-box"><i class="bi bi-shield-check"></i></div>
+                        <h4>حماية الأرباح</h4>
+                        <p class="text-muted">نظام دقيق يتتبع كل مصاريفك (بذور، ري، عمالة) ويحسب لك صافي الربح لحظة بلحظة.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="icon-box"><i class="bi bi-satellite"></i></div>
+                        <h4>مراقبة فضائية</h4>
+                        <p class="text-muted">تحليل صور الأقمار الصناعية لاكتشاف مشاكل الري والتربة قبل فوات الأوان.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card h-100">
+                        <div class="icon-box"><i class="bi bi-cpu"></i></div>
+                        <h4>مستشار AI ذكي</h4>
+                        <p class="text-muted">توصيات مخصصة لضيعتك حول الوقت المثالي للسقي ومكافحة الآفات بناءً على حالة الطقس.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <span class="trial-badge mb-3 d-inline-block">تجربة مجانية لمدة شهر كامل</span>
+                <h2 class="fw-bold">استثمر في ذكاء ضيعتك</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-md-5">
+                    <div class="card border-0 shadow-sm rounded-4 p-4 text-center">
+                        <div class="card-body">
+                            <h5 class="text-muted mb-4">باقة الانطلاقة الذكية</h5>
+                            <div class="price-tag mb-2">100 <small class="fs-6">درهم</small></div>
+                            <p class="text-success fw-bold mb-4">+ 100 درهم لتفعيل الذكاء الاصطناعي</p>
+                            <hr>
+                            <ul class="list-unstyled text-end py-3">
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> لوحة تحكم شاملة للمصاريف</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> تتبع فواتير الطاقة والماء</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> تحليل الأقمار الصناعية (باقة AI)</li>
+                                <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i> نصائح الري والتسميد (باقة AI)</li>
+                            </ul>
+                            <a href="#" class="btn btn-success w-100 rounded-pill py-3 fw-bold">ابدأ الآن</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 bg-dark text-white text-center">
+        <div class="container">
+            <h3 class="fw-bold mb-3">AgriSmart</h3>
+            <p class="mb-4">الأرض كتعطي، والسيستيم كيحمي.</p>
+            <div class="social-links mb-4">
+                <i class="bi bi-facebook mx-2"></i>
+                <i class="bi bi-whatsapp mx-2"></i>
+                <i class="bi bi-linkedin mx-2"></i>
+            </div>
+            <p class="small text-muted mb-0">© 2026 AgriSmart. جميع الحقوق محفوظة.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
